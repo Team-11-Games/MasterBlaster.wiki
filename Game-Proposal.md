@@ -1,5 +1,3 @@
-Game Proposal:
-
 Master Blaster is a game that uses concepts from X-Com and Steamworld Heist. It is a 2D turn-based strategy game. We will be using unreal as our engine.
 
 We basically want the game to be like Steamworld Heist but with stick figures as the art, smarter enemies, and projectiles combat.
