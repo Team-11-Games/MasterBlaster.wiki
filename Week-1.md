@@ -1,0 +1,5 @@
+We met up on Monday after presenting our game proposal to talk about how we were going to make our first playable. We looked at all the things we wanted to have by our first playable from our game proposal and wrote down what each of us had to do based off our roles. We decided that the most important piece is the unit system, which includes hp, mobility, and location for player/enemy units. Thus, by Monday, Travis hopes to have that up and running. Tatiana will have some basic moves the enemy AI can do relevant to its location on the map. Nic will have the "Art" and some basic map generation. Again, we hope to have this all by Monday, where we will re-group and discuss any problems/recommendations and more tasks to bring us one step closer to our first playable.
+
+Travis: Gameplay Programming/Audio
+Tatiana: Enemy AI/ Decision Making/ Audio
+Nic: Level Generation/ Unit Pathfinding/ "Art"
