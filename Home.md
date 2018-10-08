@@ -2,8 +2,12 @@
 Week 2 of working on the Project, Tatiana has been looking more into AI and seeing how to implement it into the project. Tatiana is also currently working on Game State/Game Mode and the Main Menu, which she hopes to finish by Friday and have most of the basic AI code done. She is having trouble with her visual studios and Unreal engine when opening the project up when cloning from Github. She is new to C++ so she will have to do some research and have to manage her time to have this done by this weekend. Hopefully next week will just be a week of debugging and doing quick fixes to the game.
 
 This weekend Nic finished his first iteration of the level generation system for Master Blaster. This first attempt tries to draw the entire map by placing each tile one at a time with random deviations. It's not going to accomplish what we want. Now we're taking things in a new direction by building the individuals rooms of the map by hand and stitching them together in a random order to get a more engaging playing field.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week2/Nic1.png)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week2/Nic2.png)
 
 Week 2 of working on project, Travis has been researching the weapons and projectiles in 2D Unreal Games. Travis is currently working on the main Blaster class and attempting to link it to the BaseUnit class. He hopes to have this done by Tuesday. After completing the blaster, Travis will work on the main Laser projectile class, which he will link to the weapon. This will include determining the launch angle based on the Unit’s movement. Speaking of movement, Travis will be working with Nick to implement the Unit movement on the generated maps. Travis is getting more familiar with implementing C++ classes in an Unreal Project. Travis hopes to have the first fired shots by Thursday.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week2/Week2PicTravis.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week2/Week2PicTravis2.PNG)
 
 # Week 1
 We met up on Monday after presenting our game proposal to talk about how we were going to make our first playable. We looked at all the things we wanted to have by our first playable from our game proposal and wrote down what each of us had to do based off our roles. We decided that the most important piece is the unit system, which includes hp, mobility, and location for player/enemy units. Thus, by Monday, Travis hopes to have that up and running. Tatiana will have some basic moves the enemy AI can do relevant to its location on the map. Nic will have the "Art" and some basic map generation. Again, we hope to have this all by Monday, where we will re-group and discuss any problems/recommendations and more tasks to bring us one step closer to our first playable.
@@ -11,6 +15,11 @@ We met up on Monday after presenting our game proposal to talk about how we were
 Travis: Gameplay Programming/Audio
 Tatiana: Enemy AI/ Decision Making/ Audio
 Nic: Level Generation/ Unit Pathfinding/ "Art"
+
+https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week1/1.jpg
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week1/2.jpg)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week1/3.jpg)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week1/4.jpg)
 
 
 # Game Proposal
