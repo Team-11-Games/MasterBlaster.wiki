@@ -1,3 +1,7 @@
+# Week 3
+For week 3, Nic finished the second iteration of the level generator. It's much more flexible and achieves results closer to what we desired in the first place.
+
+
 # Week 2
 Week 2 of working on the Project, Tatiana has been looking more into AI and seeing how to implement it into the project. Tatiana is also currently working on Game State/Game Mode and the Main Menu, which she hopes to finish by Friday and have most of the basic AI code done. She is having trouble with her visual studios and Unreal engine when opening the project up when cloning from Github. She is new to C++ so she will have to do some research and have to manage her time to have this done by this weekend. Hopefully next week will just be a week of debugging and doing quick fixes to the game.
 
