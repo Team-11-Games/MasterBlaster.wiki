@@ -1,5 +1,12 @@
 # Week 3
-For week 3, Nic finished the second iteration of the level generator. It's much more flexible and achieves results closer to what we desired in the first place.
+For week 3, Nic finished the second iteration of the level generator. In this version, the level generator accepts a library of rooms that are designed by hand, and places them in a random order such that each room fits with the next. It looks a little something like this: ![](https://imgur.com/a/jmqX8vM)
+
+The code behind it is split across several functions to make editing less of a nightmare: 
+![](https://imgur.com/a/ZuHozsE)
+
+With this system, rooms can be added and removed from the library easily.
+
+As an added bonus, the level generator accepts a seed for the random number generator it uses (or seeds itself randomly if none is provided).
 
 
 # Week 2
