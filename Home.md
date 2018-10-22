@@ -1,3 +1,7 @@
+# Week 4
+For week 4, Nic made all sorts of stuff. This week he made the Player Control System, The Unit Selection System, the Unit Movement System, and Basic Unit Spawning. 
+
+
 # Week 3
 For week 3, Nic finished the second iteration of the level generator. In this version, the level generator accepts a library of rooms that are designed by hand, and places them in a random order such that each room fits with the next. It looks a little something like this: 
 ![](https://imgur.com/a/jmqX8vM)
