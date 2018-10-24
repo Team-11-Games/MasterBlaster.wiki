@@ -1,7 +1,8 @@
 # Week 4
 Week 4 on working on the project, Tatiana did the turn system. There has been A LOT of computer programs and running the project on her laptop. Almost every time she pulls from GitHub, she has a building error. She thinks it's her computer and is trying to see if she could get another laptop for the remaining of the project. She tried to re-download unreal and visual studios, but the build and running issues are still there. It's weird because Nic and Travis don't have any problems and Tatiana is spending hours fixing this problems each week. Sometimes she has to ask Nic for help and they spend a few hours trying to come up with solutions. Tatiana is definitely going to have to do something about this because at this rate she will not be able to get anything done. Moreover, Tatiana went back to try to fix the health bar. She tried to check if she could see any visible errors in the health variables in the C++ code but could not see anything. She should have asked help beforehand and will learn from this mistake. She knows she needs to know how to test if variables are functioning properly. Furthermore, Tatiana also made the power point for the first playable presentation. For the future, she has to work on enemy AI, fixing the health bar and the pause menu, put some audio, and making a game over menu. She has a lot to do before test day in 2 weeks and needs to fix her computer problems.
 
-For week 4, Nic made all sorts of stuff. This week he made the Player Control System, The Unit Selection System, the Unit Movement System, and Basic Unit Spawning. 
+For week 4, Nic made all sorts of stuff. This week he made the Player Control System, The Unit Selection System, the Unit Movement System, and Basic Unit Spawning. He spent most of his time on the unit movement system.
+
 
 
 # Week 3
@@ -18,6 +19,7 @@ With this system, rooms can be added and removed from the library easily.
 
 As an added bonus, the level generator accepts a seed for the random number generator it uses (or seeds itself randomly if none is provided).
 
+Week 3, Travis researched raycasting and struggled with finding an easy solution. He decided to get the unit's location and the location of the mouse. With those, he could draw a line between them so that the player can direct their shot easily.
 
 # Week 2
 Week 2 of working on the Project, Tatiana has been looking more into AI and seeing how to implement it into the project. Tatiana is also currently working on Game State/Game Mode and the Main Menu, which she hopes to finish by Friday and have most of the basic AI code done. She is having trouble with her visual studios and Unreal engine when opening the project up when cloning from Github. She is new to C++ so she will have to do some research and have to manage her time to have this done by this weekend. Hopefully next week will just be a week of debugging and doing quick fixes to the game.
