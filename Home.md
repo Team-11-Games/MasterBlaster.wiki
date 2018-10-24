@@ -23,6 +23,7 @@ With this system, rooms can be added and removed from the library easily.
 As an added bonus, the level generator accepts a seed for the random number generator it uses (or seeds itself randomly if none is provided).
 
 Week 3, Travis researched raycasting and struggled with finding an easy solution. He decided to get the unit's location and the location of the mouse. With those, he could draw a line between them so that the player can direct their shot easily.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week3/Travis.PNG)
 
 # Week 2
 Week 2 of working on the Project, Tatiana has been looking more into AI and seeing how to implement it into the project. Tatiana is also currently working on Game State/Game Mode and the Main Menu, which she hopes to finish by Friday and have most of the basic AI code done. She is having trouble with her visual studios and Unreal engine when opening the project up when cloning from Github. She is new to C++ so she will have to do some research and have to manage her time to have this done by this weekend. Hopefully next week will just be a week of debugging and doing quick fixes to the game.
