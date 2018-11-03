@@ -1,4 +1,5 @@
 # Week 6
+For the week leading up to the big play test, Nic worked on an amazing system for spawning enemies and cover elements into the game's tile maps at runtime. He is truly a wizard. 
 
 # Week 5
 Tatiana realized that what she was seeing on her computer the last week was not the same thing her teammates were seeing on their screen. She is going to buy a new laptop or borrow one in the meantime since she believes it has something to do with her physical computer and not GitHub.
