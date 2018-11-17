@@ -38,14 +38,14 @@ For the week leading up to the big play test, Nic worked on an amazing system fo
 
 # Week 5
 
-##Tatiana
+## Tatiana
 Tatiana realized that what she was seeing on her computer the last week was not the same thing her teammates were seeing on their screen. She is going to buy a new laptop or borrow one in the meantime since she believes it has something to do with her physical computer and not GitHub.
 
 ***
 
 # Week 4
 
-##Tatiana
+## Tatiana
 Week 4 on working on the project, Tatiana did the turn system. There has been A LOT of computer problems with running the project on her laptop. Almost every time she pulls from GitHub, she has a building error. She thinks it's her computer and is trying to see if she could get another laptop for the remaining of the project. She tried to re-download unreal and visual studios, but the build and running issues are still there. It's weird because Nic and Travis don't have any problems and Tatiana is spending hours fixing this problems each week. Sometimes she has to ask Nic for help and they spend a few hours trying to come up with solutions. Tatiana is definitely going to have to do something about this because at this rate she will not be able to get anything done. Moreover, Tatiana went back to try to fix the health bar. She tried to check if she could see any visible errors in the health variables in the C++ code but could not see anything. She should have asked help beforehand and will learn from this mistake. She knows she needs to know how to test if variables are functioning properly. Furthermore, Tatiana also made the power point for the first playable presentation. For the future, she has to work on enemy AI, fixing the health bar and the pause menu, put some audio, and making a game over menu. She has a lot to do before test day in 2 weeks and needs to fix her computer problems.
 
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week4/health.PNG)
