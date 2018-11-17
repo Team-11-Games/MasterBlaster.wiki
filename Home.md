@@ -1,11 +1,14 @@
 # Week 9
 
 # Week 8
+Travis worked on ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
 
 # Week 7
+Leading up to the play test, Travis worked on unit damage, allowing the friendly and enemy units to take damage when hit by the projectile. Nic assisted him with killing the units.
 
 # Week 6
 For the week leading up to the big play test, Nic worked on an amazing system for spawning enemies and cover elements into the game's tile maps at runtime. He is truly a wizard. 
+Travis worked on a new way of displaying the raycast because the debug line did not look the best.
 
 # Week 5
 Tatiana realized that what she was seeing on her computer the last week was not the same thing her teammates were seeing on their screen. She is going to buy a new laptop or borrow one in the meantime since she believes it has something to do with her physical computer and not GitHub.
