@@ -1,3 +1,9 @@
+# Week 9
+
+# Week 8
+
+# Week 7
+
 # Week 6
 For the week leading up to the big play test, Nic worked on an amazing system for spawning enemies and cover elements into the game's tile maps at runtime. He is truly a wizard. 
 
