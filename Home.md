@@ -7,7 +7,7 @@ For week 9, Nic has been continuing his quality of life improvements. This week 
 
 # Week 8
 
-##Travis
+## Travis
 Travis worked on ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
 
 Our game showed up to the playtest in a state we were not happy with. We were missing some features we really wanted, had difficulties teaching our testers how to play, and experience some bugs and crashes. 
