@@ -10,7 +10,6 @@ For week 9, Nic has been continuing his quality of life improvements. This week 
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1261.PNG)
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1262.JPG)
 
-## Travis
 
 ***
 
