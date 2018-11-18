@@ -27,15 +27,20 @@ Nic noticed that players would often get confused when they switched their selec
 Leading up to the play test, Travis worked on unit damage, allowing the friendly and enemy units to take damage when hit by the projectile. Nic assisted him with killing the units.
 
 ## Nic
-For the week leading up to the big play test, Nic worked on an amazing system for elements into the game's tile maps at run-time. It's a huge step in keeping our game's system modular and modifiable. Every room we make for the level generation system is now a tile map with two layers, level geometry and spawns. The level geometry layer is a static layer that simply defines the shape of the room and static obstacles in it. The spawn layer is hidden in game, and marked with special elements of the tile set that signify what actor to spawn at that location in the level. The red E marks an enemy unit spawn point, and the box with a shield in it is where cover elements are placed. This system can be easily expanded to spawn more varied, dynamic actors into the level at run time.
+For the week leading up to the big play test, Nic worked on an amazing system for spawning elements into the game's tile maps at run-time. It's a huge step in keeping our game's system modular and modifiable. Every room we make for the level generation system is now a tile map with two layers, level geometry and spawns. The level geometry layer is a static layer that simply defines the shape of the room and static obstacles in it. The spawn layer is hidden in game, and marked with special elements of the tile set that signify what actor to spawn at that location in the level. The red E marks an enemy unit spawn point, and the box with a shield in it is where cover elements are placed. This system can be easily expanded to spawn more varied, dynamic actors into the level at run time.
 
 ***
 
 # Week 6
+## Nic
+For week 6, Nic worked on tightening up the player controls. The player camera is now prohibited from panning outside of the level, through the level, or so far away from the level that nothing is visible anymore. He also added some more rooms to the level generation system, increased the unit movement range, and began work a new spawn system that will make it easier to insert actors into the generated levels, that he can hopefully explain better next week when it should be done.
 
 ***
 
 # Week 5
+
+## Nic
+This week Nic has been scrambling to get features in for our first playable demo. He hooked up the turn system with the rest of the game's systems to refresh player units action points and restrict player controls on the enemy turn. He also helped Travis get the projectile system into the game just in time for the demo, with 40 minutes to spare, because he's an Unreal Wizard.
 
 ## Tatiana
 Tatiana realized that what she was seeing on her computer the last week was not the same thing her teammates were seeing on their screen. She is going to buy a new laptop or borrow one in the meantime since she believes it has something to do with her physical computer and not GitHub.
