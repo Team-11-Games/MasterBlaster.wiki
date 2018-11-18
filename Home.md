@@ -1,5 +1,8 @@
 # Week 9
 
+## Tatiana
+Tatiana is working on enemy AI. First, making sure that the enemy always shoots in the right direction and always shoots. There were some glitches with that for test day. Second, she will make sure that the enemy will not always make the shot to make the game more fun and have a more human-like enemy. Thirdly, she will make sure that the player can move and shoot, shoot, or just move when it's their turn if needed using their action points. This will be done over the next week and a half to have it ready for last minute bugs before Thanksgiving break. 
+
 ## Nic
 For week 9, Nic has been continuing his quality of life improvements. This week he removed our placeholder unit sprites, and replaced them with properly animated stick characters. The new characters have both idle and run animations, and this animations play at the appropriate times. Nic noticed that these changes actually helped the player experience more than he thought they would. In our game, while a unit is moving it cannot run or shoot, and player commands to that unit are ignored. When the game didn't have animations, the line between that running state and idle state could be hard to see as the unit slowed to a stop. The animation states do a wonderful job of showing what state a unit was in. 
 
