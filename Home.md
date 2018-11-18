@@ -88,11 +88,11 @@ Week 3 on working on the project, Tatiana finished the Main Menu with start and 
 
 ## Nic
 For week 3, Nic finished the second iteration of the level generator. In this version, the level generator accepts a library of rooms that are designed by hand, and places them in a random order such that each room fits with the next. It looks a little something like this: 
-![](https://imgur.com/a/jmqX8vM)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/C9vLh9E%20-%20Imgur.jpg)
 
 
 The code behind it is split across several functions to make editing less of a nightmare: 
-![](https://imgur.com/a/ZuHozsE)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/KhTNKce%20-%20Imgur.jpg)
 
 With this system, rooms can be added and removed from the library easily.
 
