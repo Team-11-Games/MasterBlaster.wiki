@@ -42,8 +42,12 @@ For the week leading up to the big play test, Nic worked on an amazing system fo
 ***
 
 # Week 6
+
 ## Nic
 For week 6, Nic worked on tightening up the player controls. The player camera is now prohibited from panning outside of the level, through the level, or so far away from the level that nothing is visible anymore. He also added some more rooms to the level generation system, increased the unit movement range, and began work a new spawn system that will make it easier to insert actors into the generated levels, that he can hopefully explain better next week when it should be done.
+
+## Tatiana
+Tatiana spent most of this week setting up her laptop and making sure everything was working properly. Tatiana started looking into the enemy AI.
 
 ***
 
