@@ -5,6 +5,9 @@ Tatiana is working on enemy AI. First, making sure that the enemy always shoots 
 
 ## Nic
 For week 9, Nic has been continuing his quality of life improvements. This week he removed our placeholder unit sprites, and replaced them with properly animated stick characters. The new characters have both idle and run animations, and this animations play at the appropriate times. Nic noticed that these changes actually helped the player experience more than he thought they would. In our game, while a unit is moving it cannot run or shoot, and player commands to that unit are ignored. When the game didn't have animations, the line between that running state and idle state could be hard to see as the unit slowed to a stop. The animation states do a wonderful job of showing what state a unit was in. 
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1260.JPG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1261.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1262.PNG)
 
 ***
 
