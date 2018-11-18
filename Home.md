@@ -16,6 +16,7 @@ Tatiana was out most of the week and knows she will be working on it all of next
 
 ## Travis
 Travis worked on ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_8.PNG)
 
 ## Nic
 For his part, Nic spent this week on quality-of-life and stability improvements. 
@@ -35,16 +36,22 @@ Leading up to play test day, Tatiana was in charge of making sure there were fun
 
 ## Travis
 Leading up to the play test, Travis worked on unit damage, allowing the friendly and enemy units to take damage when hit by the projectile. Nic assisted him with killing the units.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_7.PNG)
 
 ## Nic
 For the week leading up to the big play test, Nic worked on an amazing system for spawning elements into the game's tile maps at run-time. It's a huge step in keeping our game's system modular and modifiable. Every room we make for the level generation system is now a tile map with two layers, level geometry and spawns. The level geometry layer is a static layer that simply defines the shape of the room and static obstacles in it. The spawn layer is hidden in game, and marked with special elements of the tile set that signify what actor to spawn at that location in the level. The red E marks an enemy unit spawn point, and the box with a shield in it is where cover elements are placed. This system can be easily expanded to spawn more varied, dynamic actors into the level at run time.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/LevelGen.JPG)
 
 ***
 
 # Week 6
 
+## Travis
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_6.PNG)
+
 ## Nic
 For week 6, Nic worked on tightening up the player controls. The player camera is now prohibited from panning outside of the level, through the level, or so far away from the level that nothing is visible anymore. He also added some more rooms to the level generation system, increased the unit movement range, and began work a new spawn system that will make it easier to insert actors into the generated levels, that he can hopefully explain better next week when it should be done.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/Week6.JPG)
 
 ## Tatiana
 Tatiana spent most of this week setting up her laptop and making sure everything was working properly. Tatiana started looking into the enemy AI.
