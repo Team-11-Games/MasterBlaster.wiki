@@ -27,7 +27,7 @@ Nic noticed that players would often get confused when they switched their selec
 Leading up to the play test, Travis worked on unit damage, allowing the friendly and enemy units to take damage when hit by the projectile. Nic assisted him with killing the units.
 
 ## Nic
-For the week leading up to the big play test, Nic worked on an amazing system for spawning enemies and cover elements into the game's tile maps at runtime.  
+For the week leading up to the big play test, Nic worked on an amazing system for elements into the game's tile maps at run-time. It's a huge step in keeping our game's system modular and modifiable. Every room we make for the level generation system is now a tile map with two layers, level geometry and spawns. The level geometry layer is a static layer that simply defines the shape of the room and static obstacles in it. The spawn layer is hidden in game, and marked with special elements of the tile set that signify what actor to spawn at that location in the level. The red E marks an enemy unit spawn point, and the box with a shield in it is where cover elements are placed. This system can be easily expanded to spawn more varied, dynamic actors into the level at run time.
 
 ***
 
