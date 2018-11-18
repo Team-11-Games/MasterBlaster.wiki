@@ -29,6 +29,10 @@ Nic noticed that players would often get confused when they switched their selec
 ***
 
 # Week 7
+
+## Tatiana
+Leading up to play test day, Tatiana was in charge of making sure there were functioning enemies. This means Tatiana had to make sure the turn system was working correctly, enemies could shoot if in range, and try to fix the health bar. Tatiana had to learn how to work around using C++ and reading code her teammates wrote to be able to understand what she had to change and alter. With this said, she was able to get the correct enemies to shoot back when the players got close to her. However, there was something wrong with the vector math and Tatiana hadn't worked on that part, so she tried to fix it. Unfortunately, she couldn't in so little time.
+
 ## Travis
 Leading up to the play test, Travis worked on unit damage, allowing the friendly and enemy units to take damage when hit by the projectile. Nic assisted him with killing the units.
 
