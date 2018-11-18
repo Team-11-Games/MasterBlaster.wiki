@@ -11,6 +11,9 @@ For week 9, Nic has been continuing his quality of life improvements. This week 
 # Week 8
 Our game showed up to the playtest in a state we were not happy with. We were missing some features we really wanted, had difficulties teaching our testers how to play, and experienced some bugs and crashes. 
 
+## Tatiana
+Tatiana was out most of the week and knows she will be working on it all of next week. She has to work on the enemy AI.
+
 ## Travis
 Travis worked on ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
 
