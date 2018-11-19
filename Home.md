@@ -6,6 +6,9 @@ Tatiana is working on enemy AI. First, making sure that the enemy always shoots 
 ## Nic
 For week 9, Nic has been continuing his quality of life improvements. This week he removed our placeholder unit sprites, and replaced them with properly animated stick characters. The new characters have both idle and run animations, and this animations play at the appropriate times. Nic noticed that these changes actually helped the player experience more than he thought they would. In our game, while a unit is moving it cannot run or shoot, and player commands to that unit are ignored. When the game didn't have animations, the line between that running state and idle state could be hard to see as the unit slowed to a stop. The animation states do a wonderful job of showing what state a unit was in. 
 
+## Travis
+Travis has continued to improve the ricochet raycast. He has also started implementing a new shooting process using the keyboard instead of mouse, making it feel smoother. He is adding a bobbing effect to this raycast to add to the difficulty of hitting a perfect shot.
+
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1260.JPG)
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1261.PNG)
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1262.JPG)
@@ -20,7 +23,7 @@ Our game showed up to the playtest in a state we were not happy with. We were mi
 Tatiana was out most of the week and knows she will be working on it all of next week. She has to work on the enemy AI.
 
 ## Travis
-Travis worked on ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
+Travis worked on a ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_8.PNG)
 
 ## Nic
