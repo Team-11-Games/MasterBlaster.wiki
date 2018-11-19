@@ -74,6 +74,9 @@ This week Nic has been scrambling to get features in for our first playable demo
 ## Tatiana
 Tatiana realized that what she was seeing on her computer the last week was not the same thing her teammates were seeing on their screen. She is going to buy a new laptop or borrow one in the meantime since she believes it has something to do with her physical computer and not GitHub.
 
+## Travis
+This week, Travis continued working on the projectiles to make them match the paper drawing theme.
+
 ***
 
 # Week 4
