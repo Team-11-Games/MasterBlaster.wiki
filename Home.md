@@ -1,3 +1,12 @@
+# Week 10
+
+## Tatiana
+
+## Nic
+
+## Travis
+
+
 # Week 9
 
 ## Tatiana
