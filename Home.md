@@ -10,6 +10,9 @@
 # Week 10
 
 ## Tatiana
+Tatiana worked on making the enemy shoot. After a few days, she asked Travis for help since he knows more about it. Then, Tatiana went to work more on the AI of the enemy. She used a behavior tree. With the complications of C++ and using blueprints, Tatiana has had a lot of learning to do. It's also hard to debug because any change of C++ code requires a build and compile on unreal which takes at least 5 minutes every time, so for any small change it is annoying. Now, Tatiana is very close to having the enemy move and shoot to desired locations. When she is done debugging, she wants to make the AI more sophisticated with moving behind the boxes or using health to calculate which movement it should make. First, she has to fix the health though so it's working properly. We have been pushing it to the side for the longest time but there is no slacking anymore.
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAI/Pictures/Week10/EnemyBT.JPG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAI/Pictures/Week10/UnitServiceEnemyBT.JPG)
 
 ## Nic
 
