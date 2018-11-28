@@ -27,9 +27,9 @@ For week 9, Nic has been continuing his quality of life improvements. This week 
 ## Travis
 Travis has continued to improve the ricochet raycast. He has also started implementing a new shooting process using the keyboard instead of mouse, making it feel smoother. He is adding a bobbing effect to this raycast to add to the difficulty of hitting a perfect shot.
 
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1260.JPG)
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1261.PNG)
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/IMG_1262.JPG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/IMG_1260.JPG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/IMG_1261.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/IMG_1262.JPG)
 
 
 ***
@@ -42,7 +42,7 @@ Tatiana was out most of the week and knows she will be working on it all of next
 
 ## Travis
 Travis worked on a ricochet raycast, allowing the player to more easily see where the projectile will travel when fired.
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_8.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/week_8.PNG)
 
 ## Nic
 For his part, Nic spent this week on quality-of-life and stability improvements. 
@@ -62,22 +62,22 @@ Leading up to play test day, Tatiana was in charge of making sure there were fun
 
 ## Travis
 Leading up to the play test, Travis worked on unit damage, allowing the friendly and enemy units to take damage when hit by the projectile. Nic assisted him with killing the units.
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_7.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/week_7.PNG)
 
 ## Nic
 For the week leading up to the big play test, Nic worked on an amazing system for spawning elements into the game's tile maps at run-time. It's a huge step in keeping our game's system modular and modifiable. Every room we make for the level generation system is now a tile map with two layers, level geometry and spawns. The level geometry layer is a static layer that simply defines the shape of the room and static obstacles in it. The spawn layer is hidden in game, and marked with special elements of the tile set that signify what actor to spawn at that location in the level. The red E marks an enemy unit spawn point, and the box with a shield in it is where cover elements are placed. This system can be easily expanded to spawn more varied, dynamic actors into the level at run time.
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/LevelGen.JPG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/LevelGen.JPG)
 
 ***
 
 # Week 6
 
 ## Travis
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/week_6.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/week_6.PNG)
 
 ## Nic
 For week 6, Nic worked on tightening up the player controls. The player camera is now prohibited from panning outside of the level, through the level, or so far away from the level that nothing is visible anymore. He also added some more rooms to the level generation system, increased the unit movement range, and began work a new spawn system that will make it easier to insert actors into the generated levels, that he can hopefully explain better next week when it should be done.
-![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAi/Pictures/NewPics/Week6.JPG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/NewPics/Week6.JPG)
 
 ## Tatiana
 Tatiana spent most of this week setting up her laptop and making sure everything was working properly. Tatiana started looking into the enemy AI.
@@ -102,14 +102,14 @@ This week, Travis continued working on the projectiles to make them match the pa
 ## Tatiana
 Week 4 on working on the project, Tatiana did the turn system. There has been A LOT of computer problems with running the project on her laptop. Almost every time she pulls from GitHub, she has a building error. She thinks it's her computer and is trying to see if she could get another laptop for the remaining of the project. She tried to re-download unreal and visual studios, but the build and running issues are still there. It's weird because Nic and Travis don't have any problems and Tatiana is spending hours fixing this problems each week. Sometimes she has to ask Nic for help and they spend a few hours trying to come up with solutions. Tatiana is definitely going to have to do something about this because at this rate she will not be able to get anything done. Moreover, Tatiana went back to try to fix the health bar. She tried to check if she could see any visible errors in the health variables in the C++ code but could not see anything. She should have asked help beforehand and will learn from this mistake. She knows she needs to know how to test if variables are functioning properly. Furthermore, Tatiana also made the power point for the first playable presentation. For the future, she has to work on enemy AI, fixing the health bar and the pause menu, put some audio, and making a game over menu. She has a lot to do before test day in 2 weeks and needs to fix her computer problems.
 
-![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week4/health.PNG)
-![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week4/main_menu.PNG)
-![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week4/pause.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/Week4/health.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/Week4/main_menu.PNG)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/Week4/pause.PNG)
 
 
 ## Nic
 For week 4, Nic made all sorts of stuff. This week he made the Player Control System, The Unit Selection System, the Unit Movement System, and Basic Unit Spawning. He spent most of his time on the unit movement system.
-![](https://github.com/Team-11-Games/MasterBlaster/blob/MainMenuandGameStates/Pictures/Week4/Week4Nic.png)
+![](https://github.com/Team-11-Games/MasterBlaster/blob/master/Pictures/Week4/Week4Nic.png)
 
 ## Travis
 Week 4, Travis worked extensively trying to direct the projectile along the raycast. He found great difficulty in creating the 2D direction in a 3D world. Luckily, Nic was able to assist him on the final angle. Travis also finished and linked the fire action to the player controls.
