@@ -15,7 +15,10 @@ Tatiana worked on making the enemy shoot. After a few days, she asked Travis for
 ![](https://github.com/Team-11-Games/MasterBlaster/blob/EnemyAI/Pictures/Week10/UnitServiceEnemyBT.JPG)
 
 ## Nic
+This week Nic made Mr. Boom, the automated turret of extreme danger. Mr. Boom spawns into the map like regular enemies, but instead fires six low damage projectiles directly at the nearest player unit in range. The idea is to have a stationary enemy variant that causes chaos with multiple shots, but is less effective at straight up killing units. 
 
+Nic also investigated the crashing issues and believes he has found the cause. God have mercy on his soul if he's right.
+ 
 ## Travis
 
 
