@@ -3,6 +3,9 @@
 ## Tatiana
 
 ## Nic
+For the final week Nic has been squashing bugs and fixing crashes with the game state. He found many areas where actors were holding on to pointers for other actors, which prevented Unreal from garbage collecting actors marked for destruction. Actors were unexpectedly getting stuck in a "Pending Kill" state because of these dangling references. After the clean-up, the game is now crash free. While he was at it, he refactored several areas of the game to make them more flexible and maintainable in preparation for some rapid iterations before the big demo.
+
+He also made an in-game tutorial for new players that is pretty awesome. It's as simple UI flipbook that displays at the beginning of each match and can be dismissed at any point.  
 
 ## Travis
 
