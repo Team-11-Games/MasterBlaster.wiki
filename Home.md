@@ -1,6 +1,7 @@
 # Week 11 (Current week/last week)
 
 ## Tatiana
+For the final week Tatiana has been trying to fix the health bars and fixing the enemy AI. She has found that all the code that was done in C++ just isn't working and has tried hours to debug it but nothing. She then moved on to starting from scratch and do it in blueprints and in unreal. It works now but the takeDamage for the units still has a lot of bugs so in the perspective of the game, we are still working on it. Also, the enemyAI kept looping so Tatiana took care of that. There was never a point where Tatiana put that it shouldn't be doing something anymore which is the whole point of a behavioral tree. 
 
 ## Nic
 For the final week Nic has been squashing bugs and fixing crashes with the game state. He found many areas where actors were holding on to pointers for other actors, which prevented Unreal from garbage collecting actors marked for destruction. Actors were unexpectedly getting stuck in a "Pending Kill" state because of these dangling references. After the clean-up, the game is now crash free. While he was at it, he refactored several areas of the game to make them more flexible and maintainable in preparation for some rapid iterations before the big demo.
