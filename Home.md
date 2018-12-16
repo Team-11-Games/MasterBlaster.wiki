@@ -1,4 +1,4 @@
-# Week 11 (Current week/last week)
+# Week 11 (Final Week)
 
 ## Tatiana
 For the final week Tatiana has been trying to fix the health bars and fixing the enemy AI. She has found that all the code that was done in C++ just isn't working and has tried hours to debug it but nothing. She then moved on to starting from scratch and do it in blueprints and in unreal. It works now but the takeDamage for the units still has a lot of bugs so in the perspective of the game, we are still working on it. Also, the enemyAI kept looping so Tatiana took care of that. There was never a point where Tatiana put that it shouldn't be doing something anymore which is the whole point of a behavioral tree. 
