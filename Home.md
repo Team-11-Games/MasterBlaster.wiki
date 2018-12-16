@@ -8,7 +8,7 @@ For the final week Nic has been squashing bugs and fixing crashes with the game 
 
 He also made an in-game tutorial for new players that is pretty awesome. It's as simple UI flipbook that displays at the beginning of each match and can be dismissed at any point.  
 
-Nic also took on finishing the enemy AI for Tatiana. He used a behavior tree to control the AI's actions, and quickly brought the AI into a workable state because he is ~~god's greatest gift to team 11~~ awesome.
+Nic also took on finishing the enemy AI for Tatiana. He used the behavior tree he made last week to control the AI's actions, and quickly brought the AI into a workable state. He is ~~god's greatest gift to team 11~~ awesome.
 
 # Week 10
 
